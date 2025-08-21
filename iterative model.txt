@@ -1,0 +1,25 @@
+# Iterative methodology: building model in stages
+
+# First iteration coefficients
+a1, b1, c1 = -0.05, 1.5, 15
+
+# Second iteration: Improved based on feedback or observed results
+a2, b2, c2 = -0.04, 1.4, 14
+
+def predict_temperature(T, a, b, c):
+    return a * T**2 + b * T + c
+
+def iterative_model():
+    print("🔁 Iterative Model: First Iteration\n")
+    for T in range(0, 24):
+        t = predict_temperature(T, a1, b1, c1)
+        print(f"Hour {T}: {t:.2f}°C")
+
+    print("\n🔁 Iterative Model: Second Iteration (Improved Model)\n")
+    for T in range(0, 24):
+        t = predict_temperature(T, a2, b2, c2)
+        print(f"Hour {T}: {t:.2f}°C")
+
+# Run the iterative model
+iterative_model()
+
