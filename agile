@@ -1,0 +1,16 @@
+# Sprint 1: Base model
+def agile_sprint1():
+    print("Agile Sprint 1: Basic functional model")
+    for T in range(0, 12):
+        t = -0.05*T**2 + 1.5*T + 15
+        print(f"Hour {T}: {t:.2f}°C")
+
+# Sprint 2: Extended to 24 hours
+def agile_sprint2():
+    print("\nAgile Sprint 2: Full 24-hour prediction")
+    for T in range(12, 24):
+        t = -0.05*T**2 + 1.5*T + 15
+        print(f"Hour {T}: {t:.2f}°C")
+
+agile_sprint1()
+agile_sprint2()
