@@ -1,0 +1,10 @@
+# One-time development assuming fixed requirements
+a, b, c = -0.05, 1.5, 15  # Fixed coefficients based on prior study
+
+def waterfall_model():
+    print("Waterfall Development: One-time model created and deployed.")
+    for T in range(0, 24):
+        t = a*T**2 + b*T + c
+        print(f"Hour {T}: {t:.2f}°C")
+
+waterfall_model()
